@@ -5,3 +5,8 @@ Project M 팀 위키입니다.
 
 # 리소스 관련
 * [파일 추출](https://github.com/hyunsang-shim/Project-M/wiki/%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98-%ED%8C%8C%EC%9D%BC-%EC%B6%94%EC%B6%9C)
+
+
+
+# 작업일지
+* [2018-10-31](https://github.com/hyunsang-shim/Project-M/wiki/%EC%9E%91%EC%97%85-%EC%9D%BC%EC%A7%80)
