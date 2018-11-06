@@ -3,7 +3,9 @@ Welcome to the Project-M wiki!
 Project M 팀 위키입니다.
 
 # 기획 관련
-### 1. [캐릭터 기능](https://github.com/hyunsang-shim/Project-M/wiki/%EC%BA%90%EB%A6%AD%ED%84%B0-%EA%B8%B0%EB%8A%A5)
+### 1. 게임 사양
+### 2. [씬 분류](https://github.com/hyunsang-shim/Project-M/wiki/%EC%94%AC%EC%9D%98-%EC%A2%85%EB%A5%98)
+### 3. [캐릭터 기능](https://github.com/hyunsang-shim/Project-M/wiki/%EC%BA%90%EB%A6%AD%ED%84%B0-%EA%B8%B0%EB%8A%A5)
 
 # 리소스 관련
 * [파일 추출](https://github.com/hyunsang-shim/Project-M/wiki/%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98-%ED%8C%8C%EC%9D%BC-%EC%B6%94%EC%B6%9C)
