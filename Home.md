@@ -4,7 +4,7 @@ Project M 팀 위키입니다.
 
 # 기획 관련
 ### 1. 게임 사양
-### 2. [씬 분류](https://github.com/hyunsang-shim/Project-M/wiki/%EC%94%AC%EC%9D%98-%EC%A2%85%EB%A5%98)
+### 2. [씬의 종류](https://github.com/hyunsang-shim/Project-M/wiki/%EC%94%AC%EC%9D%98-%EC%A2%85%EB%A5%98)
 ### 3. [캐릭터 기능](https://github.com/hyunsang-shim/Project-M/wiki/%EC%BA%90%EB%A6%AD%ED%84%B0-%EA%B8%B0%EB%8A%A5)
 
 # 코드
