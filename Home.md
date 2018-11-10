@@ -16,5 +16,4 @@ Project M 팀 위키입니다.
 * [언리얼 3dmax Umodel 언팩툴](https://github.com/hyunsang-shim/Project-M/wiki/%EC%96%B8%EB%A6%AC%EC%96%BC----3dmax---Umodel-%EC%96%B8%ED%8C%A9%ED%88%B4)
 
 
-# 작업일지
-* [2018-10-31](https://github.com/hyunsang-shim/Project-M/wiki/%EC%9E%91%EC%97%85-%EC%9D%BC%EC%A7%80)
+# [작업기록](https://github.com/hyunsang-shim/Project-M/wiki/%EC%9E%91%EC%97%85-%EC%9D%BC%EC%A7%80)
