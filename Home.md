@@ -7,9 +7,11 @@ Project M 팀 위키입니다.
 ### 2. [씬 분류](https://github.com/hyunsang-shim/Project-M/wiki/%EC%94%AC%EC%9D%98-%EC%A2%85%EB%A5%98)
 ### 3. [캐릭터 기능](https://github.com/hyunsang-shim/Project-M/wiki/%EC%BA%90%EB%A6%AD%ED%84%B0-%EA%B8%B0%EB%8A%A5)
 
+# 코드
+### 1. [네트워크](https://github.com/hyunsang-shim/Project-M/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC)
+
 # 리소스 관련
 * [파일 추출](https://github.com/hyunsang-shim/Project-M/wiki/%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98-%ED%8C%8C%EC%9D%BC-%EC%B6%94%EC%B6%9C)
-
 
 
 # 작업일지
